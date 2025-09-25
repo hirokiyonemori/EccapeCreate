@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2d8b0882c51949d48b62705081ba672d
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/Scrmizu/Scripts/Runtime/Scrmizu.asmdef
+  uploadId: 639386

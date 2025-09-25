@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6a483d55faa6478498da5c06bc2e8255
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Resources/DOTweenSettings.asset
+  uploadId: 639386

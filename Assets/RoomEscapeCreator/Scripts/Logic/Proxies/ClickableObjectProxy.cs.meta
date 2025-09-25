@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 6bb1abcd8ba91ac47853259a555b222d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Logic/Proxies/ClickableObjectProxy.cs
+  uploadId: 639386

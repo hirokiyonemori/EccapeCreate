@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f2657d90245d2d14f8c43b1453c4e761
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/BackButton.prefab
+  uploadId: 639386

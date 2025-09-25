@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 0174da329e26c714ab52b22b269a58c4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 200
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Logic/UI/Menus/Leaderboard.cs
+  uploadId: 639386

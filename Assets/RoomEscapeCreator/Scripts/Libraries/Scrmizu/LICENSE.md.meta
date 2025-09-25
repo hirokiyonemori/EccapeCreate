@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 97f17b49daf7fbc4f85e203041a82603
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/Scrmizu/LICENSE.md
+  uploadId: 639386

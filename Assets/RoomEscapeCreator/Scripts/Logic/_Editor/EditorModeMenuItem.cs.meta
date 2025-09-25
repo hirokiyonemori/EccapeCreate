@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: d51d8396fc9d54443b9b9604c30f99be
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Logic/_Editor/EditorModeMenuItem.cs
+  uploadId: 639386

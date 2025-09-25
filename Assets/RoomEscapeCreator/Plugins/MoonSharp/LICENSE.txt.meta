@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 90d5c3bd2e3cd7542bd48439215c3c65
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Plugins/MoonSharp/LICENSE.txt
+  uploadId: 639386

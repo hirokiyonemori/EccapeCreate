@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 99c32fafe1967cb46a1c05e9590cf741
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Logic/UI/Menus/MessageBoxMenu.cs
+  uploadId: 639386

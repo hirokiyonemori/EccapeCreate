@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 852affc2a26630a4f875a8a14a9341b5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Animations/Container.controller
+  uploadId: 639386

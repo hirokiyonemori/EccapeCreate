@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: fb2e16a3d1280334a9e05394e1890f09
+timeCreated: 1464629200
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/com.unity.uiextensions/Runtime/Resources/Shaders/UISoftAdditive.shader
+  uploadId: 639386

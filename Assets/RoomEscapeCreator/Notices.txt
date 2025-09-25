@@ -1,0 +1,28 @@
+Unity-UI-Extensions
+MIT License
+https://bitbucket.org/UnityUIExtensions/unity-ui-extensions/src/release/LICENSE.md
+
+Newtonsoft.Json-for-Unity-13.0.102
+MIT License
+https://github.com/jilleJr/Newtonsoft.Json-for-Unity/blob/master/LICENSE.md
+
+MoonSharp
+3-clause BSD
+https://github.com/moonsharp-devs/moonsharp/blob/master/LICENSE
+
+RTLTMPro
+MIT License
+https://github.com/pnarimani/RTLTMPro/blob/master/LICENSE
+
+Scrmizu
+MIT License
+https://github.com/ToshikiImagawa/Scrmizu/blob/master/LICENSE.md
+
+Font License
+link: https://www.fontspace.com/lambda-font-f72029
+
+MenuMusic (Pixie Makeover)
+https://pixabay.com/music/fantasy-dreamy-childrens-pixie-makeover-125559/
+
+InGameMusic (Deep in the Dell)
+https://pixabay.com/music/fantasy-dreamy-childrens-deep-in-the-dell-126916/

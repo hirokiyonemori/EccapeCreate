@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: cc8f3b943bbf58c46b826353fca10d4d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/AssetsManager/SceneAutoLoader.cs
+  uploadId: 639386

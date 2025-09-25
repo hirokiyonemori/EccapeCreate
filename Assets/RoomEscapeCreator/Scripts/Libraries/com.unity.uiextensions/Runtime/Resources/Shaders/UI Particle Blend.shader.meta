@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 98fed5ba500a9a04a80325266b9911bb
+timeCreated: 1502443970
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/com.unity.uiextensions/Runtime/Resources/Shaders/UI
+    Particle Blend.shader
+  uploadId: 639386

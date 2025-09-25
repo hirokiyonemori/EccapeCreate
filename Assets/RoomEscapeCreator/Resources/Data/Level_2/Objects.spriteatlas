@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Objects
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 0
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 21300000, guid: e8bb179e7a932664cb3c2cc1c9613d49, type: 3}
+    - {fileID: 21300000, guid: 4e6460f406232e34db4e03ceb523ab97, type: 3}
+    - {fileID: 21300000, guid: bdcacefa060a64845b5f976bd116d1c5, type: 3}
+    - {fileID: 21300000, guid: 388bc5ada0256a84f915c1fd69c758f1, type: 3}
+    - {fileID: 21300000, guid: f1f2d17947d3cce48af76d766c4dc4d0, type: 3}
+    - {fileID: 21300000, guid: c0c73aa5011d57547b151da8ba2b9c04, type: 3}
+    - {fileID: 21300000, guid: c1621d67f341a4449a408e259a82872f, type: 3}
+    - {fileID: 21300000, guid: 8dc4be64d6bdc9844a055dbd7c3af99a, type: 3}
+    - {fileID: 21300000, guid: ac85ce4092efc8947bafccd7b6c547f5, type: 3}
+    - {fileID: 21300000, guid: e806cae668c179c4f8410874725843f7, type: 3}
+    - {fileID: 21300000, guid: f742a3ebbf8072846801908bd2e94a86, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - ac85ce4092efc8947bafccd7b6c547f5: 21300000
+    - 8dc4be64d6bdc9844a055dbd7c3af99a: 21300000
+    - 4e6460f406232e34db4e03ceb523ab97: 21300000
+    - c0c73aa5011d57547b151da8ba2b9c04: 21300000
+    - e806cae668c179c4f8410874725843f7: 21300000
+    - c1621d67f341a4449a408e259a82872f: 21300000
+    - f1f2d17947d3cce48af76d766c4dc4d0: 21300000
+    - bdcacefa060a64845b5f976bd116d1c5: 21300000
+    - f742a3ebbf8072846801908bd2e94a86: 21300000
+    - 388bc5ada0256a84f915c1fd69c758f1: 21300000
+    - e8bb179e7a932664cb3c2cc1c9613d49: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: ac85ce4092efc8947bafccd7b6c547f5, type: 3}
+  - {fileID: 21300000, guid: 8dc4be64d6bdc9844a055dbd7c3af99a, type: 3}
+  - {fileID: 21300000, guid: 4e6460f406232e34db4e03ceb523ab97, type: 3}
+  - {fileID: 21300000, guid: c0c73aa5011d57547b151da8ba2b9c04, type: 3}
+  - {fileID: 21300000, guid: e806cae668c179c4f8410874725843f7, type: 3}
+  - {fileID: 21300000, guid: c1621d67f341a4449a408e259a82872f, type: 3}
+  - {fileID: 21300000, guid: f1f2d17947d3cce48af76d766c4dc4d0, type: 3}
+  - {fileID: 21300000, guid: bdcacefa060a64845b5f976bd116d1c5, type: 3}
+  - {fileID: 21300000, guid: f742a3ebbf8072846801908bd2e94a86, type: 3}
+  - {fileID: 21300000, guid: 388bc5ada0256a84f915c1fd69c758f1, type: 3}
+  - {fileID: 21300000, guid: e8bb179e7a932664cb3c2cc1c9613d49, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - HammerHeadIcon
+  - HammerHandleIcon
+  - HammerHandle
+  - BrokenKeyIcon
+  - KeyIcon
+  - FixedHammer
+  - Volume
+  - Key
+  - PaperIcon
+  - Paper
+  - Hammer
+  m_RenderDataMap: {}
+  m_Tag: Objects
+  m_IsVariant: 0

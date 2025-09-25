@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: f9720c17bc047f2418283d9cfe63dbde
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Logic/UI/Menus/LevelsProgress.cs
+  uploadId: 639386

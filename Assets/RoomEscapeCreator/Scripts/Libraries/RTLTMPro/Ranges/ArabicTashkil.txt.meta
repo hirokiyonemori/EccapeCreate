@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a0aa9da4f11bf1c478eb9d7ae8646403
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/RTLTMPro/Ranges/ArabicTashkil.txt
+  uploadId: 639386

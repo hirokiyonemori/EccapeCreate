@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 82f03327844a53c46bdf409d1de3104f
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Resources/Data/Level_1/Script.txt
+  uploadId: 639386

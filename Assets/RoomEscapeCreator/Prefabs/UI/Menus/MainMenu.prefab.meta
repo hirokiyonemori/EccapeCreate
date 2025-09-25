@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: eb1a337286ead324da196f4e650e99f3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/Menus/MainMenu.prefab
+  uploadId: 639386

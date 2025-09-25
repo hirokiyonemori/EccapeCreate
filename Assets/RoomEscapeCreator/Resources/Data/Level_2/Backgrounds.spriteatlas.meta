@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d9995e9863a9655439ec9fe73b3340a4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4343727234628468602
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Resources/Data/Level_2/Backgrounds.spriteatlas
+  uploadId: 639386

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f698db2d682c53c43bd7af641143caa7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4343727234628468602
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Resources/Data/Level_2/Objects.spriteatlas
+  uploadId: 639386

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bd563885d324f5f4f8f35170f5f4a499
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/Menus/Event/SmallPoint.prefab
+  uploadId: 639386

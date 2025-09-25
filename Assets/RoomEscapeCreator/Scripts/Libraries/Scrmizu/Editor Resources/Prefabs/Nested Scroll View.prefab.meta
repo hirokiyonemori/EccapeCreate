@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dcc8c8380005f4e0f9edaa41fa9de9e8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/Scrmizu/Editor Resources/Prefabs/Nested
+    Scroll View.prefab
+  uploadId: 639386

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 84d5dff52d9d7204dbb6523ad797e17f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4343727234628468602
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Resources/Levels.spriteatlas
+  uploadId: 639386

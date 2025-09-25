@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: ab3b3c72cd6b43559c592fa4120f618f
+timeCreated: 1579430412
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/Scrmizu/Scripts/Editor/ScrmizuEditorUtil.cs
+  uploadId: 639386

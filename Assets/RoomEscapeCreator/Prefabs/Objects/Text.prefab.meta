@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 47be16b53fe3a6e48a360c50ba64c5c9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/Objects/Text.prefab
+  uploadId: 639386

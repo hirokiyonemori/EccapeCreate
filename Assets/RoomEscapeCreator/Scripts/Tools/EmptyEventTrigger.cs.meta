@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a60eb86c6ec722d489a9d57fc18a2d4d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Tools/EmptyEventTrigger.cs
+  uploadId: 639386

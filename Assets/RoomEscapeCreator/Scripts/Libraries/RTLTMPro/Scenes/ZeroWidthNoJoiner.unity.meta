@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8e45958bcccee704dad185c0bd9f1614
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/RTLTMPro/Scenes/ZeroWidthNoJoiner.unity
+  uploadId: 639386

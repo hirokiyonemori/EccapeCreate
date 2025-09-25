@@ -1,0 +1,1 @@
+{"Rooms":[{"Id":"Room1","Objects":[],"Data":{},"ChildRoom":false},{"Id":"Room_7_792521","Objects":[],"Data":{"bgPath":""},"ChildRoom":false}],"Duration":0,"Script":"Script"}

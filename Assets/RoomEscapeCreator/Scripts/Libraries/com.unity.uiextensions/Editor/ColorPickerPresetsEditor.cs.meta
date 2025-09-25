@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 0dc729b738fb01043ac4c04b78575a98
+timeCreated: 1520733906
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/com.unity.uiextensions/Editor/ColorPickerPresetsEditor.cs
+  uploadId: 639386

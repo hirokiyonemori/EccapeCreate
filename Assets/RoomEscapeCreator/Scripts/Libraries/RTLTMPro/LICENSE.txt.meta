@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 672f082082f63174fa9762c2364eb5c1
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/RTLTMPro/LICENSE.txt
+  uploadId: 639386

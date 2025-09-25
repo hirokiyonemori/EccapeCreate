@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 043cc4a044e7d7a48ab3ad68644eb7ec
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/TipButton.prefab
+  uploadId: 639386

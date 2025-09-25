@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 94f54fead164c4e43ad58e383aac7ab3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/Menus/BuyConfirmation.prefab
+  uploadId: 639386

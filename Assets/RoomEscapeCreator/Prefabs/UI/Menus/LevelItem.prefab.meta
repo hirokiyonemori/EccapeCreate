@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 28ead0bb2e5137649912d3ed7b3c0193
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/Menus/LevelItem.prefab
+  uploadId: 639386

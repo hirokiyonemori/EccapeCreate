@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d1a23e48825f6ff4fb559aa0bb1bb0f4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/Base/Room_Landscape.prefab
+  uploadId: 639386

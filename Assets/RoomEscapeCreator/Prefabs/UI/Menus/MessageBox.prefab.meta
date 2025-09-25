@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 50f15c9b58a116648aca170acddfb0b6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/Menus/MessageBox.prefab
+  uploadId: 639386

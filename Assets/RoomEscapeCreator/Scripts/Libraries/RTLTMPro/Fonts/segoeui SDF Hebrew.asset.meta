@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 743ff6528cc67d24bbc54d2969f0af93
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/RTLTMPro/Fonts/segoeui SDF
+    Hebrew.asset
+  uploadId: 639386

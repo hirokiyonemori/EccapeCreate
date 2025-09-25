@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 06d5eeff8e8721341b66386d4a88bd7f
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/RTLTMPro/Ranges/TashkilRanges.txt
+  uploadId: 639386

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 20a3cec82e17c6a498a89661a0464e94
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/SimpleButton.prefab
+  uploadId: 639386

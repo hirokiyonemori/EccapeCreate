@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 59c5a2db4cd9c964f99b904038af4f6b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/Objects/CombinableObject.prefab
+  uploadId: 639386

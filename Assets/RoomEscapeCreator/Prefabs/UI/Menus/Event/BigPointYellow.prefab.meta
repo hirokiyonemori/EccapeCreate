@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6b422c0b28d176044aea9198c0e293d7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/Menus/Event/BigPointYellow.prefab
+  uploadId: 639386

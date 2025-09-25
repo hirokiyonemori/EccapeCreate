@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b668f7124f8402a469a3f912eb506c7b
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Plugins/Android/AndroidManifest.xml
+  uploadId: 639386

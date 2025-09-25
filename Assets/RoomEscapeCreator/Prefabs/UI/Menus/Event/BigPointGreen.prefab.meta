@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 47f21aaf3c582aa46b86de4ec2f08944
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/Menus/Event/BigPointGreen.prefab
+  uploadId: 639386

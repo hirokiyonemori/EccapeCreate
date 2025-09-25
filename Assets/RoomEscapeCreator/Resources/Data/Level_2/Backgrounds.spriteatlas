@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Backgrounds
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 0
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 21300000, guid: 87f25044f45ae694a9b8fa20ff177066, type: 3}
+    - {fileID: 21300000, guid: c9cbf99a6653a3c459ed90d0edf2b027, type: 3}
+    - {fileID: 21300000, guid: 4b5f2eac64ce532449f1f9a879e5312c, type: 3}
+    - {fileID: 21300000, guid: f2899d58fabc68145813d5f96b92df53, type: 3}
+    - {fileID: 21300000, guid: e2e1452c5033a3748a60004dcb372332, type: 3}
+    - {fileID: 21300000, guid: 93a44989d53ea4b4c9463c0d73c83f46, type: 3}
+    - {fileID: 21300000, guid: 3aeeca87fc199094b8063808597a4db3, type: 3}
+    - {fileID: 21300000, guid: 71cd728ab594c8a47bb94a8568aa53ec, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 87f25044f45ae694a9b8fa20ff177066: 21300000
+    - 3aeeca87fc199094b8063808597a4db3: 21300000
+    - f2899d58fabc68145813d5f96b92df53: 21300000
+    - 93a44989d53ea4b4c9463c0d73c83f46: 21300000
+    - 71cd728ab594c8a47bb94a8568aa53ec: 21300000
+    - c9cbf99a6653a3c459ed90d0edf2b027: 21300000
+    - e2e1452c5033a3748a60004dcb372332: 21300000
+    - 4b5f2eac64ce532449f1f9a879e5312c: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 87f25044f45ae694a9b8fa20ff177066, type: 3}
+  - {fileID: 21300000, guid: 3aeeca87fc199094b8063808597a4db3, type: 3}
+  - {fileID: 21300000, guid: f2899d58fabc68145813d5f96b92df53, type: 3}
+  - {fileID: 21300000, guid: 93a44989d53ea4b4c9463c0d73c83f46, type: 3}
+  - {fileID: 21300000, guid: 71cd728ab594c8a47bb94a8568aa53ec, type: 3}
+  - {fileID: 21300000, guid: c9cbf99a6653a3c459ed90d0edf2b027, type: 3}
+  - {fileID: 21300000, guid: e2e1452c5033a3748a60004dcb372332, type: 3}
+  - {fileID: 21300000, guid: 4b5f2eac64ce532449f1f9a879e5312c, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Room_1
+  - Room_5
+  - Room_4
+  - Room_4_3
+  - Room_Combine
+  - Room_2
+  - Room_4_2
+  - Room_3
+  m_RenderDataMap: {}
+  m_Tag: Backgrounds
+  m_IsVariant: 0

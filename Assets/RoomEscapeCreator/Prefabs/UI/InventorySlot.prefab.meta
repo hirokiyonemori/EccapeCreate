@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c8972bfc870ba7e4f891df77fd774721
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/InventorySlot.prefab
+  uploadId: 639386

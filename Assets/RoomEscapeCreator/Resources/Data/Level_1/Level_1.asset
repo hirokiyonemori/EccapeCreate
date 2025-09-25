@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a19cad48d48c9eb49a37dcd237952874, type: 3}
+  m_Name: Level_1
+  m_EditorClassIdentifier: 
+  building: {fileID: 4900000, guid: 97f2bcfebe374af409fba140c3a86ff7, type: 3}
+  scripts:
+  - {fileID: 4900000, guid: 82f03327844a53c46bdf409d1de3104f, type: 3}
+  atlases:
+  - {fileID: 4343727234628468602, guid: e52169a93f692be43883e6a9ba9429d7, type: 2}
+  - {fileID: 4343727234628468602, guid: f850518d07afcbf419733cfd423f6b0a, type: 2}
+  sounds: []
+  IsCheckPoint: 0
+  assetBundle: {fileID: 0}

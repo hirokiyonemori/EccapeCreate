@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 253b141227a8aa14581cee90512e24ce
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Logic/UI/Menus/BuyConfirmationWindow.cs
+  uploadId: 639386

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: cf73a0a4b5ea8994f916cd18a97c564b
+timeCreated: 1464476220
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/com.unity.uiextensions/Runtime/Resources/Shaders/UIParticleHidden.shader
+  uploadId: 639386

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 53d9c3a1298482b468b127627bde2b99
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/Objects/Timer.prefab
+  uploadId: 639386

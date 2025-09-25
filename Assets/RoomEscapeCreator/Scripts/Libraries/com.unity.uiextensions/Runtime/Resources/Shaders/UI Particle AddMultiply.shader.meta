@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 088bbfd9222ee044cb4e4699336e9ff1
+timeCreated: 1502443969
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/com.unity.uiextensions/Runtime/Resources/Shaders/UI
+    Particle AddMultiply.shader
+  uploadId: 639386

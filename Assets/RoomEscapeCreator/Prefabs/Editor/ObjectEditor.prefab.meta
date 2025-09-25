@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bed969de3a9169149aae1ba099aa73f0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/Editor/ObjectEditor.prefab
+  uploadId: 639386

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5f44e674caa07dc469be0e880d49ea02
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/Menus/LeaderboardItem.prefab
+  uploadId: 639386

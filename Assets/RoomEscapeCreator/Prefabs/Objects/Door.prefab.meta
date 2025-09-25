@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f72bcf844d81c69409f8c73db5898e37
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/Objects/Door.prefab
+  uploadId: 639386

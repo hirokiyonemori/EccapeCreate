@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Shop
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 21300000, guid: 987968d7a3b07734f8990a845823e8ee, type: 3}
+    - {fileID: 21300000, guid: a8fa0487a4df6454eab1eac6067895ec, type: 3}
+    - {fileID: 21300000, guid: 1e4f8f0c52b0eff41a2c247f71f4dc2a, type: 3}
+    - {fileID: 21300000, guid: c8bd462983fa4654982915faef1968e3, type: 3}
+    - {fileID: 21300000, guid: c8953151a876aa24f832206ee49bf912, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - c8953151a876aa24f832206ee49bf912: 21300000
+    - a8fa0487a4df6454eab1eac6067895ec: 21300000
+    - 987968d7a3b07734f8990a845823e8ee: 21300000
+    - c8bd462983fa4654982915faef1968e3: 21300000
+    - 1e4f8f0c52b0eff41a2c247f71f4dc2a: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: c8953151a876aa24f832206ee49bf912, type: 3}
+  - {fileID: 21300000, guid: a8fa0487a4df6454eab1eac6067895ec, type: 3}
+  - {fileID: 21300000, guid: 987968d7a3b07734f8990a845823e8ee, type: 3}
+  - {fileID: 21300000, guid: c8bd462983fa4654982915faef1968e3, type: 3}
+  - {fileID: 21300000, guid: 1e4f8f0c52b0eff41a2c247f71f4dc2a, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - TipIcon5
+  - TipIcon2
+  - TipIcon1
+  - TipIcon4
+  - TipIcon3
+  m_RenderDataMap: {}
+  m_Tag: Shop
+  m_IsVariant: 0

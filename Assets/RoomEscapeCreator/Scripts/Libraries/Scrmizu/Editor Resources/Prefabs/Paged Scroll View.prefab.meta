@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bdf669fb5499347fe82f895f90055fd8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/Scrmizu/Editor Resources/Prefabs/Paged
+    Scroll View.prefab
+  uploadId: 639386

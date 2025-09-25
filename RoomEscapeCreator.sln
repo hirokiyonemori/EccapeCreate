@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{5670584f-3e6f-0f42-076c-2934a748e267}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RTLTMPro", "RTLTMPro.csproj", "{4a2fab00-cfba-2e07-00a2-bc4d1619be2a}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Scrmizu", "Scrmizu.csproj", "{0dc586c4-762f-a5e0-b8a0-a9df5ca9aeda}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{2cbd4e1a-dc36-e8b6-ef35-7129f577485e}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RTLTMPro-Editor", "RTLTMPro-Editor.csproj", "{ba00680d-20ec-fc3d-8126-8ee36dfd1be1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RTLTMPro-Tests", "RTLTMPro-Tests.csproj", "{78e8f8a9-bd60-39b3-26eb-1c5ea72eee4a}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Scrmizu-Editor", "Scrmizu-Editor.csproj", "{d11f8d42-819f-681c-bc22-d56c51608796}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5670584f-3e6f-0f42-076c-2934a748e267}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5670584f-3e6f-0f42-076c-2934a748e267}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4a2fab00-cfba-2e07-00a2-bc4d1619be2a}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4a2fab00-cfba-2e07-00a2-bc4d1619be2a}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0dc586c4-762f-a5e0-b8a0-a9df5ca9aeda}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0dc586c4-762f-a5e0-b8a0-a9df5ca9aeda}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2cbd4e1a-dc36-e8b6-ef35-7129f577485e}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2cbd4e1a-dc36-e8b6-ef35-7129f577485e}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ba00680d-20ec-fc3d-8126-8ee36dfd1be1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ba00680d-20ec-fc3d-8126-8ee36dfd1be1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78e8f8a9-bd60-39b3-26eb-1c5ea72eee4a}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78e8f8a9-bd60-39b3-26eb-1c5ea72eee4a}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{d11f8d42-819f-681c-bc22-d56c51608796}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{d11f8d42-819f-681c-bc22-d56c51608796}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

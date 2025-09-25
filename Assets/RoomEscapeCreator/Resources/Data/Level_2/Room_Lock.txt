@@ -1,0 +1,26 @@
+function Loaded()
+	Volume1.OnClick("Volume1Click")
+	Volume2.OnClick("Volume2Click")
+end
+function Volume1Click()
+	Volume1.rotationZ = Volume1.rotationZ - 30
+	if math.floor(Volume1.rotationZ) == -390 then
+		Volume1.rotationZ = -30
+	end
+	Check()
+end
+function Volume2Click()
+	Volume2.rotationZ = Volume2.rotationZ - 30
+	if math.floor(Volume2.rotationZ) == -390 then
+		Volume2.rotationZ = -30
+	end
+	Check()
+end
+function Check()
+	if math.floor(Volume1.rotationZ) == 270 and math.floor(Volume2.rotationZ) == 150 then
+		GetRoom("Room_RedBox").RedBoxFront.visible = false
+		GetRoom("Room_RedBox").Key.visible = true
+		GetRoom("Room_RedBox").Lock.Done()
+		ActiveRoom("Room_RedBox")
+	end
+end

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 8e9a50fa6e6fa7a40aecbe90b4c6a2a0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/AssetsManager/ExportAssetBundleWindow.cs
+  uploadId: 639386

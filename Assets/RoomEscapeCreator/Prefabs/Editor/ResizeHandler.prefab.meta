@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e8e1882b8d10c1d4a8bb1d13c1e36ed0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/Editor/ResizeHandler.prefab
+  uploadId: 639386

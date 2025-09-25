@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: afdc9c0b74388b247b9700eb4d39167d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/Objects/Minigame.prefab
+  uploadId: 639386

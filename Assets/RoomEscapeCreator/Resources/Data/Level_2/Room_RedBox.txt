@@ -1,0 +1,7 @@
+function Loaded()
+	Lock.OnDone("BoxOpened")
+end
+
+function BoxOpened()
+	SetBackground("Backgrounds/Room_4")
+end

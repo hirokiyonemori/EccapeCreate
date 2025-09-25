@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 237b324800deec54dbdf56191cb3b1aa
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/Objects/SelectableObject.prefab
+  uploadId: 639386

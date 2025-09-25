@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: af93c13a510c657428b164d0c5ce07ef
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Prefabs/UI/Menus/Event/BigPoint.prefab
+  uploadId: 639386

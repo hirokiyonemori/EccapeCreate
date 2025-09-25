@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: b801876ddb189f94f905cd1646564fbf
+timeCreated: 1440845581
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/com.unity.uiextensions/Runtime/Scripts/Primitives/UILineTextureRenderer.cs
+  uploadId: 639386

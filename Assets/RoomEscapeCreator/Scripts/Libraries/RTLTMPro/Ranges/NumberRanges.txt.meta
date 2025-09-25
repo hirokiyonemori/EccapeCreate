@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0d935f9911301164891a67888539dffe
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244293
+  packageName: Room Escape Creator
+  packageVersion: 1.0
+  assetPath: Assets/RoomEscapeCreator/Scripts/Libraries/RTLTMPro/Ranges/NumberRanges.txt
+  uploadId: 639386
