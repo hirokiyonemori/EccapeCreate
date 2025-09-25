@@ -21,6 +21,7 @@ namespace RoomScape
         }
 
         [SerializeField] private List<HintData> hints = new List<HintData>();
+        [SerializeField] private string currentLevelId = "1";
 
         public event Action<HintData> OnHintUsed;
         public event Action<HintData> OnAnswerShown;
@@ -80,6 +81,14 @@ namespace RoomScape
                 if (result)
                 {
                     hint.isUsed = true;
+                    
+                    // CSVシステムにも使用済みをマーク
+                    var hintDataManager = FindFirstObjectByType<HintDataManager>();
+                    if (hintDataManager != null)
+                    {
+                        hintDataManager.MarkHintAsUsed(objectId);
+                    }
+                    
                     UIManager.Instance.ShowMessage(hint.hintText);
                     OnHintUsed?.Invoke(hint);
                 }
@@ -96,6 +105,14 @@ namespace RoomScape
             if (hint != null)
             {
                 UIManager.Instance.ShowMessage(hint.answerText);
+                
+                // CSVシステムにも答え表示を通知
+                var hintDataManager = FindFirstObjectByType<HintDataManager>();
+                if (hintDataManager != null)
+                {
+                    hintDataManager.ShowAnswer(objectId);
+                }
+                
                 OnAnswerShown?.Invoke(hint);
             }
         }
@@ -106,15 +123,54 @@ namespace RoomScape
             {
                 hint.isUsed = false;
             }
+            
+            // CSVシステムのヒントもリセット
+            var hintDataManager = FindFirstObjectByType<HintDataManager>();
+            if (hintDataManager != null)
+            {
+                hintDataManager.ResetHintsForLevel(currentLevelId);
+            }
         }
 
         public void LoadHintsFromLevel(string levelId)
         {
-            // レベルに応じたヒントデータを読み込む
-            // 実際の実装では、JSONファイルやデータベースから読み込む
+            currentLevelId = levelId;
             hints.Clear();
 
-            // 例：レベル1のヒントデータ
+            // 新しいCSVシステムを使用してヒントデータを読み込む
+            var hintDataManager = FindFirstObjectByType<HintDataManager>();
+            if (hintDataManager != null)
+            {
+                var csvHints = hintDataManager.GetHintsForLevel(levelId);
+                
+                // CSVデータを既存のHintData形式に変換
+                foreach (var csvHint in csvHints)
+                {
+                    var hint = new HintData
+                    {
+                        objectId = csvHint.objectId,
+                        hintText = csvHint.hintText,
+                        answerText = csvHint.answerText,
+                        tipOrder = csvHint.tipOrder,
+                        isUsed = csvHint.isUsed
+                    };
+                    hints.Add(hint);
+                }
+
+                Debug.Log($"CSVからレベル {levelId} のヒントデータを読み込みました: {hints.Count}件");
+            }
+            else
+            {
+                // フォールバック: デフォルトのヒントデータ
+                LoadDefaultHintsForLevel(levelId);
+            }
+        }
+
+        /// <summary>
+        /// デフォルトのヒントデータを読み込む（CSVシステムが利用できない場合）
+        /// </summary>
+        private void LoadDefaultHintsForLevel(string levelId)
+        {
             if (levelId == "1")
             {
                 AddHint("key_1", "鍵がどこかに隠されているようです。", "鍵は本棚の後ろに隠されています。", 1);
