@@ -15,6 +15,7 @@ namespace RoomScape
         [SerializeField] private GameObject gameApiManagerPrefab;
         [SerializeField] private GameObject audioManagerPrefab;
         [SerializeField] private GameObject hintManagerPrefab;
+        [SerializeField] private GameObject hintDataManagerPrefab;
         [SerializeField] private GameObject shopManagerPrefab;
         [SerializeField] private GameObject localizationManagerPrefab;
         [SerializeField] private GameObject eventsManagerPrefab;
@@ -107,6 +108,20 @@ namespace RoomScape
                 {
                     GameObject audioManagerObj = new GameObject("AudioManager");
                     audioManagerObj.AddComponent<AudioManager>();
+                }
+            }
+
+            // Initialize HintDataManager (CSV system)
+            if (HintDataManager.Instance == null)
+            {
+                if (hintDataManagerPrefab != null)
+                {
+                    Instantiate(hintDataManagerPrefab);
+                }
+                else
+                {
+                    GameObject hintDataManagerObj = new GameObject("HintDataManager");
+                    hintDataManagerObj.AddComponent<HintDataManager>();
                 }
             }
 
